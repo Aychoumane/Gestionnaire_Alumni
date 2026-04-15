@@ -1,0 +1,104 @@
+/* =========================
+   PROFIL PAGE
+========================= */
+
+body {
+    background: #f4f6f9;
+}
+
+/* centre la card */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+/* carte principale */
+.profile-card {
+    width: 800px;
+    background: white;
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* nom du profil */
+.profile-card h1 {
+    margin-top: 0;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+/* infos générales */
+.profile-card p {
+    margin: 5px 0;
+    color: #444;
+}
+
+/* bloc poste actuel */
+.current-job {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eef2ff;
+    border-left: 5px solid #4f46e5;
+    border-radius: 8px;
+}
+
+/* titres sections */
+.profile-card h2 {
+    margin-top: 25px;
+    color: #2c3e50;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* timeline expériences */
+.timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.timeline li {
+    background: #fafafa;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-left: 4px solid #2c3e50;
+    border-radius: 8px;
+}
+
+/* événements */
+.profile-card ul {
+    padding-left: 20px;
+}
+
+.profile-card ul li {
+    margin-bottom: 6px;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .profile-card {
+        width: 100%;
+    }
+}
+
+/* =========================
+   BOUTON RETOUR
+========================= */
+
+.btn-back {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 12px;
+    background: #2c3e50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.btn-back:hover {
+    background: #1f2a36;
+}

@@ -1,0 +1,94 @@
+/* =========================
+   CONTAINER GLOBAL
+========================= */
+.stats-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* =========================
+   FILTRE
+========================= */
+.filter-bar {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.filter-bar input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.filter-bar button {
+    background: #2c3e50;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.reset-btn {
+    background: #bdc3c7;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+/* =========================
+   CARDS STATS
+========================= */
+.stats-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* TITRE */
+.stats-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+/* TEXTES */
+.stats-card p {
+    margin: 5px 0;
+}
+
+/* =========================
+   BONUS CARD
+========================= */
+.bonus {
+    border-left: 5px solid #27ae60;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+/* =========================
+   CONSIGNES
+========================= */
+.consignes {
+    background-color: #fdf6e3;
+    border-left: 5px solid #f39c12;
+    padding: 10px 15px;
+    margin: 10px 0 20px 0;
+    border-radius: 6px;
+    color: #5a4b00;
+    font-size: 14px;
+    line-height: 1.4;
+}
