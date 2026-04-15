@@ -16,3 +16,15 @@ L'utilisation d'un environnement virtuel peut être nécessaire, dans le cas où
 
 Le fichier index.html est la page principale/ d'accueil de notre site, et permet
 la visite des autres pages. 
+
+
+----------------------------------------------
+
+Afin de lancer un serveur en localhost avec php : 
+php -S localhost:8000 
+
+D'abord, il faut se situer à l'endroit où se trouve 
+le fichier index.html 
+
+Puis ouvrir sur un navigateur : 
+http://localhost:8000/index.php
